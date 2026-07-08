@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Traffic Zone Management</title>
+
+<link rel="stylesheet" href="../auth.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Smart City Traffic Management System</h1>
+<p>Traffic Zone Management</p>
+</header>
+
+<nav>
+<a href="../dashboard/dashboard.html">Dashboard</a>
+<a href="../cityuser/cityuser.html">City Users</a>
+<a href="../trafficzone/trafficzone.html">Traffic Zones</a>
+<a href="../trafficincident/trafficincident.html">Traffic Incidents</a>
+<a href="../utilitygrid/utilitygrid.html">Utility Grid</a>
+<a href="../utilityoutage/utilityoutage.html">Utility Outages</a>
+<a href="../index.html">Logout</a>
+</nav>
+
+<div class="container">
+
+<h2>Traffic Zone Details</h2>
+
+<form id="zoneForm">
+
+<label>Zone ID</label>
+<input type="number" id="zoneId">
+
+<label>Zone Name</label>
+<input type="text" id="zoneName">
+
+<label>Zone Code</label>
+<input type="text" id="zoneCode">
+
+<label>District</label>
+<input type="text" id="district">
+
+<label>Congestion Level</label>
+
+<select id="currentCongestionLevel">
+<option value="">Select</option>
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+<option>Critical</option>
+</select>
+
+<label>Signal Cycle (Seconds)</label>
+<input type="number" id="signalCycleSeconds">
+
+<br><br>
+
+<button type="button" onclick="saveZone()">Save</button>
+
+<button type="button" onclick="updateZone()">Update</button>
+
+<button type="reset">Clear</button>
+
+</form>
+
+</div>
+
+<div class="container">
+
+<h2>Search Traffic Zone</h2>
+
+<input type="number" id="searchId" placeholder="Enter Zone ID">
+
+<button onclick="searchZone()">Search</button>
+
+<button onclick="loadZones()">Refresh</button>
+
+<br><br>
+
+<table id="zoneTable">
+
+<thead>
+
+<tr>
+<th>Zone ID</th>
+<th>Name</th>
+<th>Code</th>
+<th>District</th>
+<th>Congestion</th>
+<th>Signal Cycle</th>
+<th>Actions</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="trafficzone.js"></script>
+
+</body>
+</html>

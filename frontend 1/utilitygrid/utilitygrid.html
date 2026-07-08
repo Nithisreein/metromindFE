@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Utility Grid Management</title>
+
+<link rel="stylesheet" href="../auth.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Smart City Traffic Management System</h1>
+<p>Utility Grid Management</p>
+</header>
+
+<nav>
+<a href="../dashboard/dashboard.html">Dashboard</a>
+<a href="../cityuser/cityuser.html">City Users</a>
+<a href="../trafficzone/trafficzone.html">Traffic Zones</a>
+<a href="../trafficincident/trafficincident.html">Traffic Incidents</a>
+<a href="../utilitygrid/utilitygrid.html">Utility Grid</a>
+<a href="../utilityoutage/utilityoutage.html">Utility Outages</a>
+<a href="../index.html">Logout</a>
+</nav>
+
+<div class="container">
+
+<h2>Utility Grid Details</h2>
+
+<form id="gridForm">
+
+<label>Grid ID</label>
+<input type="number" id="gridId">
+
+<label>Grid Name</label>
+<input type="text" id="gridName">
+
+<label>Grid Type</label>
+<input type="text" id="gridType">
+
+<label>District</label>
+<input type="text" id="district">
+
+<label>Capacity Units</label>
+<input type="number" id="capacityUnits">
+
+<label>Current Load</label>
+<input type="number" id="currentLoad">
+
+<label>Status</label>
+
+<select id="status">
+<option value="">Select</option>
+<option>ACTIVE</option>
+<option>INACTIVE</option>
+<option>MAINTENANCE</option>
+</select>
+
+<br><br>
+
+<button type="button" onclick="saveGrid()">Save</button>
+<button type="button" onclick="updateGrid()">Update</button>
+<button type="reset">Clear</button>
+
+</form>
+
+</div>
+
+<div class="container">
+
+<h2>Search Utility Grid</h2>
+
+<input type="number" id="searchId" placeholder="Enter Grid ID">
+
+<button onclick="searchGrid()">Search</button>
+
+<button onclick="loadGrids()">Refresh</button>
+
+<br><br>
+
+<table id="gridTable">
+
+<thead>
+
+<tr>
+<th>Grid ID</th>
+<th>Name</th>
+<th>Type</th>
+<th>District</th>
+<th>Capacity</th>
+<th>Load</th>
+<th>Status</th>
+<th>Actions</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="utilitygrid.js"></script>
+
+</body>
+</html>
